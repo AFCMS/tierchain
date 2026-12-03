@@ -21,12 +21,12 @@ jobs:
       contents: read
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
 
       - name: Install PNPM
-        uses: pnpm/setup@v3
+        uses: pnpm/setup@v3.2.0
         with:
           install: true
 
